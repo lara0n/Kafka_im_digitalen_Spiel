@@ -1,0 +1,530 @@
+Game: steam_reviews/1064310_APlacefortheUnwilling.json
+Review:
+A Place for the Unwilling: Meet me on the corner of Kafka and Lovecraft, one block north of Dickens.
+
+In A Place for the Unwilling, you control the main character who must navigate through a maze of city streets, alleys, docks and markets in a race against the clock to solve the mystery of your friend’s death, and uncover the hidden truth underlying the increasingly shadowy city. After 21 days the story ends, as each new day represents a limited opportunity to explore and discover as much of the story as you can, a pocket watch in the corner haunting your every move. You can talk to characters, obtain tasks, engage in trade, research books and newspapers, bet on literal rat races, find hidden rooms, and try to ingratiate yourself to one side of the class struggle, or the other. But you have to choose wisely how you spend your time and money, because you only get one chance before the story moves on, with or without you. 
+
+Due to the rushed pacing and extremely fragmented storytelling, the narrative feels disjointed most of the time. It's as if one grand story was written down and then run through a shredder, with the pieces being sprinkled across a game map for the players to reconstruct. What this means is that there isn't a solid, cohesive or logical progression of discovery; no dramatic unfolding, or clever associative leaps to tie the story together; instead, it feels like you are piecing the plot together at random. On the other hand, there is a lot of story to be had in Unwilling. So much so that it's impossible to get it all in a single playthrough. And in the game's defense, that's the whole point, I think. You have time in those 21 days to befriend only a few of the game's many characters, and from each character you gain a different perspective on the main story. So in that regard, Unwilling is very prismatic, a seemingly simple story that changes depending on what angle you view it from. 
+
+The main narrative is, on the whole, successful, though it does keep you at an uncomfortable distance for most of its length. There are multiple competing themes, with some meshing better than others. Life in the city, your interactions with people, and even your goals are fairly Kafka-esque; there's a sense of bureaucratic despair that looms over everything, and a certain impersonal terseness with which you engage in daily life. As the plot progresses and more of the mystery is revealed, hints of Lovecraft can be seen, with horror and sci-fi elements mentioned, along with some ominous secret knowledge. The game's setting and overall trappings have an unabashedly Dickensonian flair, with tales of orphans, street paupers, class struggles, scheming shopkeeps, gossipy spinsters and the general rough and tumble life amidst a sooty industrial society. This combination of horror and mystery fit brilliantly with the pseudo-Victorian setting, despite the impersonal qualities of the storytelling.
+
+I love everyone's backstories and side quests. For that matter, I had more genuine interest and investment in the side characters and their plights than I did the main story. It's in these small, intimate and personal moments that Unwilling really shines.
+
+Unwilling continually asks the player to take sides. Despite the city presenting a unified front, its people are anything but united. Class tensions continually boil over throughout the game, and even if you try to remain neutral, at some point you will have to choose a side. Ally with the rich and discover that they're just a bunch of petty, elitist complainers. Help the poor and find out that they're a bunch of ungrateful, ignorant bullies. Side with the City and realize just how much of an expendable pawn you really are. 
+
+Another aspect of the game that metaphorically matches our modern world perfectly is how strangers are rendered. Every person in this city is drawn as a swirling angry scribble. Scribbles walk up and down the main street, scribbles line the bar to guzzle their drinks, scribbles wait impatiently for the horse drawn carriage. If you do happen to get to know the scribbly owner of a boutique French shop, for example, then the sketchy cloud will disappear and you'll see Florence, an actual person with a name, face and discernible identity. Such is real life too, I suppose. Surrounded by more and more people in our daily lives, they mostly remain unknowable scribbles. 
+
+The character design is superb, and brings a hilarious and memorable face to each and every weird personality you encounter during your stay in the city. They're drawn in a more classically cartoony style, almost Max Fleischer-esque, and it helps them stand out from the sketchy backgrounds while still matching stylistically. The design and shape of the characters themselves is endearing and satirical at the same time. In many ways they remind me of old Punch and Judy puppets; exaggerated in all the right ways so as to elicit sympathy and a laugh in equal measures.
+
+The sound effects are great as well and deserve a mention. They really evoke the mood of each neighborhood you wander through, from the raucous din of the rambling back alleys, to the posh murmur of an upper-class social club. There is enough variety in the music too, that each area has its own well-fitting theme, and is balanced so as to never over-power the evocative ambient sounds.
+
+Not everything about playing Unwilling was a smooth stroll through the park, however. And that's another sticking point, literally. The collision detection in Unwilling is quite aggressive. I spent far too much time getting stuck on objects, set pieces, and NPC's. Tight doorways, narrow hallways, or debris on the road all represent potential roadblocks that will bring your character to a standstill. The same goes for the countless scribbly NPC's walking around; get within a hair's breadth of them and you'll come crashing to a halt.
+
+Much like life, the plot of A Place for the Unwilling continues whether you make the right decision or not. In fact, the only way to fail is to make no decision at all. Time still moves on, the story still ends, but you just miss out on the rich details that made life worth living in the first place. So, forgo the race to the finish line, and instead savor each minor moment, each throw-away line of dialogue, each character quirk, follow each stray leaf as it blows down each cobblestone street visible under the flickering gaslight, lose yourself in the hum of a placid afternoon among the crickets and grass of a manicured public garden, become, willingly, a member of this city and its many varied people. For somewhere there is a place for each of us too; a place in family, or in community, among friends or colleagues, in our home or the cities and nations in which we live. For it's in the process of seeking this place that we may, however briefly, see the real world as possibly a little bit less scribbly.
+
+[i]Full review + screenshots [url= saveorquit.com/2019/08/22/review-a-place-for-the-unwilling/] here [/url].[/i]
+--------------------------------------------------------------------------------
+Game: steam_reviews/113200_TheBindingofIsaac.json
+Review:
+[b]In short, is the game good?[/b]
+Yes, yes and triple yes.
+
+[b]Is it worth my time and money?[/b]
+Yes. Considering how cheap The Binding of Isaac + Wrath of The Lamb is, there really isn't an excuse *not to buy it*. You will most definitely sink a lot of time into the game and you will have fun.
+
+[b]Is this game for anyone?[/b]
+Considering the quasi-random nature of the gameplay, some of the runs you will do will be a walk in the park, while others may be pure nightmare. If you do not enjoy dying and losing progress over and over, this game may not be for you. If that isn't the case, go for it.
+
+[b]Linear, open-world or something else?[/b]
+Something else. No two runs will ever be the same. The room layout, boss encounters, items you will get and overall difficulty are mainly dictated at random. While the set pieces themselves do not change properties that much (maybe aside meeting stronger, "champion" versions of monsters), the way it's all set up makes every run a fresh, new experience.
+
+[b]Gameplay mechanics, gimmicks?[/b]
+You run around rooms in a 2D top-down view. You collect items that change the way your character behaves (make you faster, slower, stronger, shoot more, shoot faster, etc.). Items aren't really a necessity but without them the run may be near-impossible to do (considering the later levels where enemies deal twice as much damage and bosses have a really high level of health).
+
+[b]Graphical aesthetics, set pieces and world design?[/b]
+The game has a very dark and cartoony look, in some places even grotesque. Vibrant colours and simplified forms meet with dark and horror-like rooms filled with hideous monsters that look like something out of Lovecraft's or Kafka's work. All of it feels well put together and it shows that a lot of thought was put into the overall design.
+
+[b]Audio design and soundtrack?[/b]
+Excellent choices in sound effects as well as in the music soundtrack. Church-like ambiency clashing with hard guitar riffs and sounds of all kinds of hideous monsters go well together, creating an dark atmosphere that is immersive and enjoyable.
+
+[b]Plot, story?[/b]
+Quite unique. The top layer of the story is simple, referring to real world topics such as fundamentalism, parenting and escapism. For those brave enough to take up the challenge, the game rewards the player with a deeper meaning to the story and a bit clearer undestanding what is really going on.
+
+[b]How does the game run?[/b]
+I have played and "finished" (that is, got the last ending, since the game never really ends) the game on my 5 year old PC (Dual Core 2.66GHz, 2GB RAM, nVidia GeForce 9600GT) and it ran without much problems in fullscreen mode and on the "Auto" settings. There were instances where I was experiencing severe framerate issues due to the way the game was programmed (Flash has terrible issues when drawing lots of stuff at once, since it's all vector-based). This was happening in more "crowded" rooms such as bullet hell-esque boss fights. Changing the settings to "Low" eliminated the problem for me completely. So, if you have a similar PC to mine, just set the game to Low or Medium and it should be fine in fullscreen mode. If you have a newer machine, expect way better results.
+
+[b]Any details, character, motif, etc. you particularly liked?[/b]
+Yes, the D6 dice. Brings a completely new meta-game into your runs and adds a layer of careful planning.
+
+[b]Anything you didn't like?[/b]
+Yes. First of all, Flash. The game could run way better if it wasn't using Flash as a rendering engine. Then again, The Binding of Isaac was meant to be a side-project so it's understandable that the creators didn't have the time and/or resources to write a fully functional, brand new, custom engine from the ground up. Although that will probably change since The Binding of Isaac: Rebirth is set to come out not too far from now. Second, no controller support. While that's not a dealbreaker, it could've been easily patched in. Instead we see a "recomendation", in the options menu, to use Joy2Key. That's not a very professional way of doing things. On the other-hand, the game can be played without problems using a keyboard, so it's not a terribly big issue. Finally, lack of item descriptions. I understand that there's an element of learning when picking up items but a short description of what item does what would be nice. Instead, new players (along with myself) had to use the wiki to check if they want to really pick up this or that item.
+
+[b]Final score?[/b]
+I give The Binding of Isaac (+The Wrath of The Lamb) a Mom's Knife out of 5.
+--------------------------------------------------------------------------------
+Game: steam_reviews/1160220_ParadiseKiller.json
+Review:
+Kafkaesque lovecraftian satanic adventure fueled on pink steroids. Yeah.. Nothing of this should make sense but everything fits perfectly in an amazing lore and story.
+
+May you reach the Moon
+--------------------------------------------------------------------------------
+Game: steam_reviews/1297300_TheShore.json
+Review:
+[h1]Introduction[/h1]
+Autumn is a season of upheaval, so the Old Gods grow ever restless. They will not fade into obscurity just like the controversial author of our current source material has found his own little patch of fame and infamy. I’m talking about Howard Phillips Lovecraft and it’s almost ironic how he died penniless and with a firm conviction that he amounted to a complete failure, only to emerge post-mortem as one of the most influential fiction writers of the 20th Century. 
+
+Just like our buddy Franz Kafka from my previous review, Lovecraft would also inadvertently create his own literary and stylistic subgenre which has been “bleeding” quite profusely into gaming as well. The Shore marks Ares Dragonis’ Steam debut, case in point that you don’t need to have previous titles under your belt in order to leave a positive impression. Originality still shines within an abyss of reboots, remakes and remasters!
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2411158389
+
+[h1]Story [/h1]
+Not going to dwell a lot on the narrative since its initial ambiguity holds few secrets: main character is a fisherman called Andrew and he’s searching for his missing daughter along the shorelines of what appears to be volcanic island, judging by the pitch black terrain. A deserted lighthouse and numerous shipwrecks confirm that the place is deserted, yet you’re not alone. Like a slow descent into madness, things and thoughts change their shapes the more you push on seeking answers and closure. What starts as a seemingly benign walking simulator, eventually shifts towards survival horror with a few puzzle sections thrown in for good measure. 
+
+The pacing is on point, you feel compelled to explore since The Shore does an excellent job at offering the needed incentives in the form of Lovecraft references and collectibles scattered off the beaten paths. Linearity is less of an issue if you provided the necessary illusions of alternative choices. It helps that the developer made full use of the source material mythos. From Outer Gods, to Deep Ones and of course infamous Great Old Ones such as Cthulhu himself. Once you start questioning the perceived reality, you know you’ve gone too far to turn back. All roads will lead towards a rather ambiguous conclusion that leaves plenty of room for a sequel or interpretation at the very least.
+
+[h1]Graphics[/h1] 
+The Shore is powered by the Unreal Engine 4 in a very stable manner, leaving me no cause for complaint. I applaud the decision to remove any potential HUD elements, they would have only eroded the experience since I firmly believe adventure titles of any subgenre are best played without keyboard prompts or hand holding tips. You’re left to your own device from a clean first person perspective. Whether you choose to take screenshots along your journey or not, you’ve been provided with plenty of opportunities in the form of eye-catching scenery, events and creatures. It goes without saying that the environment gets increasingly surreal as the story progresses. Just as expected.
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2415777972
+
+ [h1]Audio[/h1]
+The sound department also received the necessary attention in the form of skilled voice acting for the narrator in equal measure to certain side characters. Soundtrack was spot on as well, never becoming repetitive or feeling out of touch with the scenes playing out before you. Almost relaxing at key points through the story but that's the literal calm before the storm, so stay alert.
+
+[h1]Gameplay[/h1]
+While I wouldn’t consider it a lengthy experience (you can probably finish it in under 4 hours if you’re not keen on exploration like I was), The Shore is cleverly structured in a manner that won’t allow boredom to set it. Exploration and peaceful collectible hunting is briskly interrupted by a totally different hunt in the form of chase sequences. Running for your life can only get you so far however. You will eventually gain the ability to fight back, Andrew’s own resilience growns as strong as his capabilities in time and the autosave implementation ensures that failure in combat isn’t unforgiving.
+
+I will advise that you constantly check the inventory for new clues as well as gaining further insight into the intricacies of the Lovecraft mythos. There will be numerous objects to pick up and study in detail, from abstract sculptures to seemingly incoherent texts. Expect some puzzle sections which will require a modicum of effort, but they’re not going to strain you too much. It’s a well balanced challenge in the end, the game never felt frustratingly hard while I definitely didn’t expect a cake walk either. Come to think of it, walking sims certainly evolved a lot since the initial days of a little Half-Life 2 mod called “Dear Esther”.
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2415778098
+
+[h1]Verdict[/h1]
+If you’re itching to get those lovecraftian desires finally sated, look no further than The Shore. It’s the closest you’ll get to a Cthulhu love letter in 2021 minus hitting the rock bottom of controversies like a certain sinking city on Steam. It’s more than decently priced for what it offers and I can say for a fact that the title has been nurtured by its dev team constantly with updates both fixing any bugs and enhacing the gameplay with a handful of previously inaccessible areas and more Steam Achievements than it had on its release date. 
+
+[h1]Strong Points[/h1]
++ Steam Achievements.
++ Beautiful visuals and game design.
++ Diversified gameplay encouraging exploration.
+
+
+[h1]Weak Points[/h1]
+- Quite short and with little replay value.
+- No Steam Trading Cards.
+
+[b]Rating 70/100[/b]
+
+[quote]This article was submitted for [url=http://steamcommunity.com/groups/ImperialReviews]Imperial Reviews[/url]. Following my [url=https://store.steampowered.com/curator/25802515-Imperial-Reviews/]Curator Page[/url], will help me keep publishing new reviews as soon as I can. I appreciate your support![/quote]
+--------------------------------------------------------------------------------
+Game: steam_reviews/1369520_Strangeland.json
+Review:
+Primordia, the previous effort by Wormwood Studios, is quite possibly my favorite "modern" point-and-click adventure. My expectations for Strangeland were sky-high, not just because of my affection for Primordia but because a) the artwork/aesthetics from Victor PFlug that were teased before release were obviously fantastic, and b) the writing in Primordia demonstrated unusually strong worldbuilding and structure, along with the sense of taking part of a broader discourse/tradition in literature, poetry, etc. Developer Mark Yohalem (who comes across as a cool guy and very accessible and generous with players) clearly knows his Shakespeare, Bible, Greeks, etc. Not to mention that Wadjet Eye is apparently allergic to publishing bad games.
+
+So were expectations reached? In terms of quality I'd say yes for the most part, but with the caveat that I don't think this game will have quite as broad an appeal as Primordia did. Partly because Primordia probably just about hit the ceiling of a niche market for an old-school indie P&C adventure, but also because of the unrelenting "inwardness" of the game. There are a lot of games with themes about the human psyche, depression, loss, etc., but even knowing somewhat what to expect I was surprised by the abrupt opening that landed us immediately inside a mindscape with an intensely singular focus. Most players should understand pretty quickly what's generally going on, making later revelations unsurprising. To be honest, I wasn't able to invest in most of the characters in the same way as the characters in Primordia because of the understanding that they were all figments or fragments. In a certain sense, there's not really a plot- the character development and exploration of a character's psychology *is* the story, and it's plumbed at depth (but again, not with much specificity). It is quality in its presentation, but may not be to everyone's tastes in the way that post-apocalyptic robots might be.
+
+The game also openly invites a boatload of easy comparisons to Edgar Allen Poe (to me the most striking influence), H.P. Lovecraft, Ray Bradbury, Kafka, H.R. Giger, the video game version of Harlan Ellison's "I Have No Mouth and I Must Scream" (both visually and in story tone), Greek tragedy, and likely a host of other influences I'm unfamiliar with. You might think that this would open up the game to criticisms about lack of originality- a carnival of horrors is hardly new ground. Given how well mined some of these themes have been, however, I was surprised at how original the game feels. You get the palpable sense that the developers pored their hearts and personalities into the game, and that really goes a long way toward making the whole project work.
+
+Finally, it should be noted how smooth and professional the game as a production. I'm loathe to even implicitly criticize my favorite old Sierra games, but the interface, difficulty, and ease of use are simply much more accessible than most of the old classics. In general the difficulty and puzzles hit the right spot I think, although I wouldn't say most puzzles stand out particularly one way or another.
+
+TLDR- It's a well-made game that the devs clearly poured their hearts into.  It will likely have a narrower appeal than Primordia, but in my book that's perfectly fine. Those looking for a personalized psychological horror will love it.
+
+EDIT- Playing through the endings I noticed that I misattributed the artwork to Spanos (who is responsible for the impressive job done in coding, VFX, and more) rather than Victor Pflug.  Apologies!
+--------------------------------------------------------------------------------
+Game: steam_reviews/1603980_IfOnAWintersNightFourTravelers.json
+Review:
+TL;DR, I couldn´t avoid myself to go on and on on the many fantastic choices this game makes, but if you find all this paragraphs way too much and just want a quick oppinion: this is one of the best free games on steam and you would be extremelly thankful you gave it a chance. You need to play this game, period. 
+
+Horror is a though nut to crack, the things you found scary now may be laughable eventually, and as time progress and all facets of culture become more mainstreamed in order to make more bank, most entertainment industry relly on cheap jump scares rather than actual horror. This is why I´ve always felt more attracted to existencial horror, not the scare itself or a shocking creature running on a hallway, but the dreadfulness of loneliness, the suspense of guilt or the horrors of understanding there´s no god, just a ball of mud in the void floting towards irrelevance on a cosmic level.
+
+If On a Winter´s Night, Four Travelers luckily falls more into the existencial horror type, with a Dantesque approach to it´s characters and stories, where we are presented with the usual "unkown character share among themselves their own stories on a weiry and unkown setting" which has become a cliche on it´s own but one that works really well and doesn´t see much use in this century´s narrative arts. Authors like H.P. Lovecraft, Edgar Allan Poe, Kafka or Mary Shelley will come out of the periphery of your subconscious while playing the three characters (the fourth isn´t playable and mostly works as the final plot twist) in this set piece taking place in early 20th century.
+
+Besides the fantastic story and writting, I cannot let pass the oportunity to mention as well how gorgeous this game looks, with a mixture of isometric perspectives and pixel art it finds a perfect tone for the stories it tells while looking astonishing in every single frame, each new area visited is a feast of class and design that deserves to be appreciated on it´s own and it´s not rare for me to simply not click anything and just contemplate the scenes. And the music, it would be impossible to give enough credit to how well excecuted and set the musical compositions in the game and how they are integrated in the scene. And it´s not just the music, every single sound cue has relevance, weight, and a real impact on the player.
+
+However not everything is gold, in the fairness of critique I must point out that the acts feel a little disjointed, while 2 and 3 are fantastic on it´s setting and execution presenting their characters and their inner worlds as well the traumas that let them to that position, 1 is the one that has the more to say about society of that period but at the same time the more realistic and short and therefor it makes less of an impact overall. The character certainly makes an impact on the end and there´s real commentary on his story, but the other two just feelt more intimate and we trully see the world through the eyes of the character in a way act 1 does not. All of them could work as movies on themselves, but perhaps the sadness of act2 and the weirdness of act3 are far more impressive, really makes you wish act1 had a similar presentation and that there were more acts. And quite frankly beyond act1 being a little soft in comparison to me the worst part is act4, you know what the twist is gona be, and it´s that... short of, presented via some short of comedic duet between the fourth passenger and a new character it removes all mystery and the tone of the game seems to switch a little bit only to provide a little bit of hope of the end of the shitstorm... it feels a little tackle and cheap for me personally, but that may be a personal taste thing. 
+
+Overall like I said in the TL;DR at the beggining, I do belive this is one of the best free games on steam, and if this the level of quality and commitment to a style we can expect from this developers, this is a promise to a future collection of amazing games. 
+
+I rate it 8 out of 9 circles of hell and half a canto, but in old english and not italian.
+--------------------------------------------------------------------------------
+Game: steam_reviews/1612920_NIGHTSLINK.json
+Review:
+Inspired by Lovecraftian/Kafkaesque/Lynchean horror and PS1 era graphics. This short title is a mystery in itself to be sure. 
+
+The developer really put some thought into that last achievement, which he has made a contest out of it. Wherein, only 5 players who discover the secret. Will be granted an actual hard-copy of the mysterious in-game cassette tapes. 
+
+Happy Hunting completionists.
+--------------------------------------------------------------------------------
+Game: steam_reviews/1817470_AnOutcry.json
+Review:
+Overall I was very impressed with the game, which some would commonly describe as a walking simulator or combat & choice narrative.
+    It is set in Vienna today and has an atmosphere that oscillates between oppressive and picturesque.
+    You play a non-binary protagonist who is ignored or actively excluded or threatened by most of her neighbors in her apartment complex.
+    At some point, ugly talking birds appear (a clear metaphor for the "New Right"), which publicly threaten the protagonist, but only a few
+    are willing to help the protagonist at all.
+    The elements in which the whole thing is presented alternate between Kafkaesque & Lovecraftian.
+    One of the most positive aspects of this story is the dense, oppressive atmosphere, which is underlined very well by the reduced color palette & the sound design, as well as the electronic or rock music.
+    The only major point of criticism is the not very sophisticated turn-based combat system.
+    8 out of 10. (:
+
+
+--------------------------------------------------------------------------------
+Game: steam_reviews/1849000_SEXwithHITLER.json
+Review:
+Sex with Hitler isn't a game for everybody. It is not only a historically accurate game about the horrors and events of the World War II, but also a journey one has a moral obligation to partake due to it's brilliant narrative. You will experience the untold story of WWII through the eyes of the german Führer, as he finds new friends to help him on his treacherous adventure.  
+Treasures such as this game often go unnoticed, only to be discovered many years later by the masses. This is the burden of the genius writer, a burden that has fallen upon geniuses such as Franz Kafka and H.P. Lovecraft, and that will undoubtebly fall upon the creators of Sex with Hitler: to achieve success, but alas, not in life. 
+
+[spoiler]0/10 cant refund gifts[/spoiler]
+--------------------------------------------------------------------------------
+Game: steam_reviews/1902850_DreamsintheWitchHouse.json
+Review:
+Something fresh comes this way!
+
+Mixing survival grinding and non-linear storytelling, you can truly make a difference in this Lovecraftian horror story.
+
+At the same time, it proves that you can take a short story and build a whole interesting game around it.
+
+Most stories by H.P. Lovecraft are reminiscent of Kafka's writings, in that there is no way to resist the strange forces pushing against the protagonist, ending in physical death, total loss of sanity or worse.
+
+However, in this game you can actually make the ending 100% positive for Walter and the good-natured inhabitants of Arkham. There is not just one character and plot, but many threads that need to be explored and possibly resolved.
+
+Part of the fun is getting to know this new kind of game, but the storytelling, the graphics and sounds are all superb, really drawing you into this strange world revolving around the happenings in an early 20th century New England town.
+
+Random events and little shufflings of MacGuffins stir things up a little, but what makes for the big differences in playthroughs are your decisions throughout the game. What stats and actions you focus upon every day determines how Walter is going to handle certain events. At other times, you simply have to let the plot do its thing, as locations and what you can do around them change.
+
+As another reviewer has remarked, you'll probaby spend the first couple weeks of your first attempt at the game mostly bumbling around, trying to get a grasp how it all works and around the things that are happening throughout the story.
+
+In summary, I highly recommend trying this game, but be careful: it's addictive in an Anno sort of way ("just one more thing...").
+
+--------------------------------------------------------------------------------
+Game: steam_reviews/1949740_BananaShooter.json
+Review:
+Uma mensagem profunda sobre o avassalador consumo de bananas em nossa decandente sociedade, uma obra que se inspira em Dostoiévski, Kafka e talvez um pouco de H.P. Lovecraft. Verdadeiramente tocante. bananas...
+--------------------------------------------------------------------------------
+Game: steam_reviews/234940_The39Steps.json
+Review:
+"The 39 Steps" is, down to its core, a slightly-interactive-novel. That being said - it's not "bad" by any means. For what it is, it's incredibly well done, and a means in which I would love to continue consume various forms of classical fiction.
+
+Based on the original espionage thriller "The 39 Steps" by John Buchan, you can definitely see where modern day spy stories came from - predating popular fictional characters like James Bond by at least 30 years. This story takes place on the verge of WWI and introduces a character named Richard Hanny, a man on the run after a young American spy divulges sensitive information to him. The game is presented mostly in beautifully painted backdrops, fuzzy silhouettes and the occasional shadow puppet show (of which are quite entertaining). These backgrounds take you from inner-city London, to the moors of Scotland and back again. There isn't much gameplay to be had (to my slight disappointment), but what is present is likened to that of a game like "TRAUMA" - drawing shapes and clicking on things to carry through the cutscene-like chapters.
+
+Simply put - the game is awesome for what it is - but it really needs a bit more interactivity. There is one part that involves the character decoding a notebook. I got really excited, thinking that I'd at least have a mini-game or a puzzle to figure out the code, but alas - the game just carries on like the book. They allow you to zoom in and out on objects you see in the environments - here I am, thinking that I'll have to do some Sherlock Holmes work and pick out clues from the zoomed-in objects, but alas - there isn't much to discover but a few timeline-appropriate advertisements and newspaper articles.
+
+I would love to digest all sorts of fiction this way. From Sherlock Holmes to H.P. Lovecraft to Franz Kafka - I would love to have this sort of artwork and voice acting and sound effects, mood, pacing, attention to detail, and the ease of taking it in via separate chapters (just incase I need to leave and come back to it) - albeit, more interactivity would be preferred.
+--------------------------------------------------------------------------------
+Game: steam_reviews/234940_The39Steps.json
+Review:
+"The 39 Steps" is, down to its core, a slightly-interactive-novel. That being said - it's not "bad" by any means. For what it is, it's incredibly well done, and a means in which I would love to continue consume various forms of classical fiction.
+
+Based on the original espionage thriller "The 39 Steps" by John Buchan, you can definitely see where modern day spy stories came from - predating popular fictional characters like James Bond by at least 30 years. This story takes place on the verge of WWI and introduces a character named Richard Hanny, a man on the run after a young American spy divulges sensitive information to him. The game is presented mostly in beautifully painted backdrops, fuzzy silhouettes and the occasional shadow puppet show (of which are quite entertaining). These backgrounds take you from inner-city London, to the moors of Scotland and back again. There isn't much gameplay to be had (to my slight disappointment), but what is present is likened to that of a game like "TRAUMA" - drawing shapes and clicking on things to carry through the cutscene-like chapters.
+
+Simply put - the game is awesome for what it is - but it really needs a bit more interactivity. There is one part that involves the character decoding a notebook. I got really excited, thinking that I'd at least have a mini-game or a puzzle to figure out the code, but alas - the game just carries on like the book. They allow you to zoom in and out on objects you see in the environments - here I am, thinking that I'll have to do some Sherlock Holmes work and pick out clues from the zoomed-in objects, but alas - there isn't much to discover but a few timeline-appropriate advertisements and newspaper articles.
+
+I would love to digest all sorts of fiction this way. From Sherlock Holmes to H.P. Lovecraft to Franz Kafka - I would love to have this sort of artwork and voice acting and sound effects, mood, pacing, attention to detail, and the ease of taking it in via separate chapters (just incase I need to leave and come back to it) - albeit, more interactivity would be preferred
+--------------------------------------------------------------------------------
+Game: steam_reviews/236450_PAC-MANChampionshipEditionDX.json
+Review:
+Pac-Man was the first game that I ever had and it wasn't even on a Atari, it was in one of those generic consoles which had the same features. That said, it's quite challenging to reinvent a game nowadays but I wouldn't be lying if I'd say that this is a fine example that worked out just fine. The gameplay is smooth and fluid, the multiplayer is also really fun. Not to mention that it's not an impossible task to release all the achievements as well. The price for it is usually sweet, so go ahead and attempt this Lovecraft universe, assembled by Kafka.
+--------------------------------------------------------------------------------
+Game: steam_reviews/250900_TheBindingofIsaacRebirth.json
+Review:
+"Zelda a link to the past" dungeons for ever but you got a quasi infinite amount of possible random builds with a lot of crazy and funny ideas ; from time to time, if you need medical breaks with your hardcore job where you need to be the best but there is a price to pay... that's quite relaxing. 
+
+RNG everywhere
+
+Deeply, Isaac is the story of the son of a broken couple, the father was violent with her mother and she just build some spiders in the roof, she decided to kill her son because "god" was asking her to do it... a broken family. That's not literal in fact, when your mother menace you with a knife you don't jump in this trap in the ground that just appeared somehow ; no, in the reality you die. Isaac's mother didn't, she did it on the platonic field, symbolically, you kill your son by shit talking him, destroying his image of himself, comparing him with his violent and crazy father... so the son become dissociative :
+
+Dissociative disorders are mental disorders that involve experiencing a disconnection and lack of continuity between thoughts, memories, surroundings, actions and identity. People with dissociative disorders escape reality in ways that are involuntary and unhealthy and cause problems with functioning in everyday life.
+
+So, that's a critic of something deeper and someone in the staff lived that, in his dissociation he had this very game idea :
+
+So has we go on, that's a critic of this broken capitalism we got today because he force so many to marry each others for the bad reasons, money. Money is necessary but without love that's just shit, a pretext to face fuck your so called "useless wife" when ever you want, and if she refuses you just slap her in the face or shoot her and psychologically destroy her the retard way. Isaac is a violent critic of this soooooooo fucked up capitalism, it's about dissociation in us inner world, and how good and evil can be what you find inside yourself, Lewis Carroll, Lovecraft, Kafka, Edgar Allan Poe... you know, all the good guys, and then they just added a lot of biblical stuff and character for the lore you will discover little by little... if you know your bible that will just be repetitions and some hum? 
+
+so that's a good game for sure, a lot of fun, 
+
+what build will I get this time ?
+--------------------------------------------------------------------------------
+Game: steam_reviews/292930_BlackMirrorI.json
+Review:
+Really want to give this game a good review based on its story and atmosphere... on what it could have been, mainly. There aren't really any gothic horror point-and-clicks kicking about - and if you're a fan of Poe, or Lovecraft the novelty value just drag you through the game. Some people seem to really dig it.
+
+However, in all honesty, Black Mirror is one of the most irritatingly designed adventure games I've played and I've played a lot of them.  The amount of time I've spent playing the game is vast, but also unrepresentative in terms of value, because the game actively revels in wasting your time. Characters speak and move at a snails pace. Te gameplay is pedantic, forcing  you backtrack constantly. So much of it is an infuriating pixel hunt. You have no ability to explore environments at your leisure, rather you must... look at this items, before talking to this person about said item, before talking to another person about a point of conversation... before the game might decide to let you pick up an item it took you hours to even notice in the first place.
+
+One part of the game involves an old lady telling you to tell her gardener to fix a doorbell. He eventually gumpily acquiesces. She then says he's to cut the grass instead. You ferry that message. He says no. You go back to the old lady and she insists. You convey her insistence... Jesus Christ, it sounds amusingly Kafkaesque but it's straight tedious.
+
+The puzzling is scant and unsatisfying. I eventually abandoned the game altogether after one puzzle expected me to know (off the top of my head) what the symbols of the zodiac look like and what order they appear in the calendar... in order to complete a slider puzzle. Nah, blood. 
+
+Shout out to the voice acting, too, which is genuinely some of the worst you'll ever hear. The main protagonist sounds like a haughty, slightly retarded sat nav...  now left broken in a kitchen basin with only dregs of power in its cells. A local pub featured in one section of the game features a laughable mashup of Scaw'ish/Oirish/Mockney accents that causes the game lurch headlong into the cringeworthy.  The're a little Oliver Twist boy and when your character interacts with him... the patter sounds like it's been lifted from To Catch a Predator, or a parody of Pennywise The Clown in a storm drain.
+
+Actually, I hate this game. Writing this has helped me come to terms with that fact. Disappointing.
+
+Thumbs down.
+--------------------------------------------------------------------------------
+Game: steam_reviews/304650_SUNLESSSEA.json
+Review:
+Well, this game managed to motivate me to write my first review, and that is something. 
+
+What a game! Such atmosphere!
+
+I play video games since a long time. I started on Videopac in the 80's at 6 years old and never stopped, so I may be a bit "blasé" at times. I had my eyes on this game since a long time but the reviews put me off quite a bit because they didn't do it justice: "lovecartian horror" they said, grindy they said... 
+
+Don't get me wrong I like lovecraft as much as the next person, but, well, let me tell you it is much more than that. It is weird fantasy done right, surrealism done right, interactive fiction done right, rogue-lik(t)e done right, post-dwarf fortress done right. 
+
+Failbetter takes you for an exploratory ride in the murky waters of the soul and spirit here, the "horror of too much sense at once", the queer, weird, violant, deep, arachnean, psychotic, scorpion, plutonian, yin energy. But you also taste the non-sense, perverse, martian, sunny, yang energy: THE SUN THE SUN THE SUN! ^^ 
+
+The premise? 
+A Victorian Era London was stollen by Bats and is now...underground. You managed to buy a ship and are now ready to answer the call of the zee. 
+I won't say more...
+
+Weird fantasy and other "underground" genres take their roots in the 19th century poetry, romanticism, naturalism and expressionism and Failbetter knows it: Mary Shelley, Maupassant's last works (La Nuit, La Peur, Le Horla etc...), Theophile Gauthier (Le Roman de la Momie, Spirite) Poe (wich was translated by Charles Baudelaire here in France), Nietzche, Dostoïevsky, the eery poetry of Emily Dickinson and even later, HG Wells (The Island of Doctor Moreau, Invisible Man, The Crystal Egg short story) can prefigure what Lovecraft wil devellop in his time, while dada, surrealism, ewpressionism and existentialism is flourishing in pre and post war Europe with Jarry, Buffet, Breton, Schiele, Munch, Sartre, Camus etc etc... 
+
+Social criticism was and is a big part of these eras and genres and Social criticism plays also a big part in Sunless Sea. It doesn't land flat on its face like many Lovecraftian works do (the best hommage to Lovecraft in my opinion is Borges short story in Aleph, "There are more things..."(Indeed there are, or maybe not... who knows? ^^) 
+
+But Failbetter knows we're in the 21st century, they know underground 19th-20th century litterature from Dostoïevsky to Palaniuk via Bukowsky and Kafka, they know of Roger Caillois and Mathieu Triclos and the different game theories, they know about Dwarf Fortress, they know chaos theory and that information is a mess and there is a lot of post-modern irony and light witticism thrown in the mix wich prevent the game to take itself too seriously and fall in the trap so many others fall into these days: Heaviness, seriousness, greyishness, brownishness (seriously the last 15 years gave me zombi and brown nausea, blasé vous dis-je ^^) ... 
+
+Yes, you are exploring anguish, the price of joy, death's door, and the different horrors that lie under the surface. Yes each run make you feel stress and hope for the safe waters of fallen london but it knows... It knows of the great joke, of the masquerade and it lets you have a taste of it, to explore it, to laugh with it. Well it knows that it doesn't really know in fact (or does it?)... Maybe it doesn't know a thing of what I talk about but I don't care, I love the game ^^ 
+I am confused now, must be the red honey... ^^
+
+If you like the idea of entering and exploring a world you don't understand, if you like stories, weird fantasy, surrealism, rôle play, reading in general then this game is for you. You will laugh in Sunless Sea too! The writing is superb and diverse. The atmosphere is great and different in each part of the zee and soundtrack and sound design is not too invasive, it pulls you in enough but does not distract you too much from reading or feeling the game. I personnally love the aesthetic and gameplay choices, a bit minimalistic but with a personality, it works really really well.... And it works on pretty humble computers too, so kudos for that...
+
+Gameplay wise, I like it, it can feel a bit grindy and repetetive due to difficulty and starting over and over but it is a big part of what is good in Sunless Sea: You will have zee fever, you will want to go out at zee and uncover its secrets, you will panic, laugh, succeed but most often die trying. This game managed to make me take a pen to take notes on what to do next, etc... In an era of social networks and wikis that's an achievement...
+
+Go check out Fallen London, the browser game, wich set the universe Sunless Sea is based from, playing the two simultaneously is a pretty good experience. 
+I have many more things to do in Sunless Sea, and i already have a good 50 hours put in. It was like finding a good book for me, wich is rare, same for games... 
+
+I bought Sunless Skies too (thank you for the discounts, by the way, I heard it is a bit less grindy, so I'll go for it if i feel bored with Sunless Sea) and waiting for Mask of the roses. Well done Failbetter and thank you for this Craft of Love ;) 
+
+PS: If you have the money, buy it full price, eyes closed, it is well well worth it!
+--------------------------------------------------------------------------------
+Game: steam_reviews/304650_SUNLESSSEA.json
+Review:
+What is it?
+In Sunless Sea you are a captain of a ship, travelling on the titular underground ocean. You steer the ship from a top down perspective and travel from islands and cities to one another, exploring the sea and sometimes fighting pirates and sea monsters. When docking in a harbor, the game changes to some sort of text adventure, where you have to decide what to to using your abilities and/or cargo to have more options or better chances to be successful.. There is also trading involved, and some RPG-elements, as both your captain and your ship have various stats, which you can improve and officers, which you can recruit. Terror is a very important game play mechanic: When traveling on the sea or making certain decision, your terror rises. If it rises too much, bad things happen, options disappear (but new might come instead). Too high terror means too high risk of death. Reducing terror can be very costly, depending where on the sea you are.
+
+What genre is this?
+I'd say Lovecraft meets Steampunk with a little Kafka and mythology. If you have played their browser game "Fallen London", it belongs in that universe. There is no real main story, but many stories parallel, e.g. most of your officers have their own story, and several of the islands. While you might die from time to time, and your next captain can inherit various belongings or stats, it is not really a roguelike: Often there is luck involved, but seldom in a game deciding way. When you get the hang of it and play rather cautious, you do not need to die at all. The position of the island changes from game to game.
+
+How does it look and sound?
+This qualifies as an Indie game. Graphics are very dark and atmospherical, sometimes gruesome. The topdown view is simple but mostly well-arranged, in the "text adventure" mode you have pictures, which again catch the atmosphere very well. There are very few tracks, but they fit the overall theme. There is no voiceacting.
+
+Game length?
+This is my main criticism: The game is great, but once you got the hang of it, it gets really, really tedious. Let me give you an example: According to the games wiki, the best trade route nets you 13 Echo (the games currency) per traded item for which you have to travel most of the map, and the ships are not very fast. The largest ship can carry a maximum of 100 items, but you need at least a third for fuel and provisions to not die. You do not have a warehouse anywhere, so you have to carry everthing with you (eg quest items, munitions, candles) all the time. Let's be very optimistic (or take a big risk) and say, you can use half of the hold for your trade good. That means from this trade run you can get 650 - ignoring the fact that you have to buy fuel and food and maybe hire crew and somehow have to reduce terror. And that you need the biggest ship for it, which costs 29 000.
+Let me say it in another way: You have to grind for money and stats, and these grinds take very, very, very, very long. The whole pacing feels like that they gonna railroad you with microtransactions, time saver dlcs and premium content any second. They do not, however.
+On the plus side, the game can be modded and it is easy to edit your savegames.
+
+TLDR?
+Fresh concept, awesome setting. Many, albeit small wall of texts. Getting from A to B takes very long and you have to get from many As to many Bs very, very often. Even for a little progress you have to invest a lot of real time (and make notes). If you are not botherd by this and have lots of free time (or are willing to edit your saves), it is a great game. 7/10
+--------------------------------------------------------------------------------
+Game: steam_reviews/374030_Virginia.json
+Review:
+Heh, hard to begin. I'm a big time Lynch, Twilight Zone, Poe, Kafka and Lovecraft fan, not so much X-Files, so getting Virginia was an obvious choice. Probably high expectations ruined it in my case. I was thinking a long time to recommend this game or not and I'm aware some will dislike the review because of the red thumb. I really like deeper art than todays popular movies and games, so please don't take my review as a bull describing a flower. Anyway:
+
+The best part for me was the music, which is obviously Twin Peaks inspired. I'm cool with the art style too, which blends nicely with the music. There are some pretty cool scenes, which are both emotional and I didn't see similar camera angles and situations in any other game, while there are plenty cliche moments too. The reason for my downvote is that this is all the game has to offer. It could be so much more. I suppose it's really not that easy to be Lynch as it seems. I'm actually fine that there ain't a single spoken word in the game, but then you need to be a badass director to evoke distinctive characters. Virginia manages to do it to some degree, but IMHO, not enough by far.  Lynch, Jarmusch, Coppola, some french directors can do it, but this simply isn't on that level and pretends to be. I don't want to be rude, but if you read still, I hope you understand my standpoint, so in a negative way, I could describe Virginia as a walking sim on rails without speech. But honestly this is so one-sided, it's not fair to the game. It makes you think "outside of the box", but unfortunately so hard, that it backfired for me. Maybe I'm just too stupid, but it has extreme changes in pace, which more confuse than excite. I think the writer should dance with the reader, not beat him. Not teach him to walk, but dance. Anyway, believe me, my review is more clear than the game :)
+
+PS: save for me was non-existent. Not just save, but game settings too. It's short so you can play it in one sitting and also you can choose chapters to start from, so no big deal, but it's surely not a plus for the dev. Despite them recommending "cinematic" 30fps, I played it with 60. Had to set to 60 fps on every start of the game.
+
+BTW The review almost took longer than the game :D
+--------------------------------------------------------------------------------
+Game: steam_reviews/391720_LayersofFear2016.json
+Review:
+-THIS IS A SPOILER FREE REVIEW-
+
+First of all thanks to Bloober Team, I had amazing 2 hours so far! I really don't often feel the urge to write a review but this EA game just blew my mind.
+
+Visuals:
+
+First of all I am very impressed by the visuals (especially considering this is based on the unity engine which is not often referred to as being this good) and the overall quality of the game so far. 
+The ...often... disturbing images are crisp and clean and the effects implemented so far simply look and feel right and stunning. Unfortunately my GTX 770 is not able of calculating my native screen resolution of 3440x1440 above 30fps constantly (no prroblem if you're running on full HD though and have a comparable gfx card).
+
+Sound:
+
+Can you please do a bit WORSE in the final product? It's just ... too good?! Music is placed where music should be in this genre, it's subtle and more often absent than present. But in case you hear some ambient music tones you can breathe again because just for a few seconds you might overhear the super creepy background noises like creaking wood and a childs steps echoing through narrow corridors. 
+
+Why we love games like these!
+
+Layers of Fear plays with the Lovecraftian kind of horror, the horror in your mind playing tricks with you. Scaring you even though you're not constantly pushed by visuals but rather sound and pure atmospheric immersion. Spiced up with the idea of (japanese silent hill'ish) shocking moments this game has what it needs to be on a par with P.T..
+What I really like about Layers of Fear so far is that it is not gritty or disgusting as the The Evil Within or Outlast approach to scare the **** out of us players. It is the Stephen King like approach of telling a story in a very psychological almost Kafkaesque style. I guess the first Amnesia would be a good comparison if you really need one.
+
+In any case I can highly recommend this game (so far) and will definitely play the rest of it but for today... no more redwine and its 11 pm here anyway. Good night and sweet dreams!
+
+PS: English is not my native language in case you find grammatical inconsistencies feel free to keep them. :)
+--------------------------------------------------------------------------------
+Game: steam_reviews/392280_TheFranzKafkaVideogame.json
+Review:
+"You know what's really cool? Franz Kafka. No, not his writing, like the dude himself! But more like the idea of him if you just read the titles of his books" is probably what the people at Daedalic heard over the phone and shrugged "Whatever, we're still coming off Deponia - we'll produce anything, just send the final build on time".
+It's just puzzles. Not in a point and click way, not even in a hidden objects kind of way, but very much in a "pray we didn't put in a Rubik's cube" early 2000's flash games kind of way. Throwback to newgrounds simulator. You've seen these before, it's just that this time around they're all in the same game. Neat.
+It's not about Kafka. Kafka is in it, the game references a lot of Kafka's writings, but as a vague aesthetic rather than a commentary or critique of Kafka's themes. This is the Lovecraft game of Kafka games if you will. The most Kafkaesque thing about this game is that when you subject yourself to it - Kafka becomes you a little bit (but not in a clever way).
+Look forward to the sequel "The Harlan Ellison Videogame" where a dude has no mouth and is booed at by computers.
+P.S. Very nice art.
+--------------------------------------------------------------------------------
+Game: steam_reviews/402530_TheLastDoorSeason2-CollectorsEdition.json
+Review:
+Slightly weaker than Season 1, but still an amazing story-driven horror adventure game. If you're looking for Lovecraft, Edgar Poe or Kafka-type unease, madness and horror, look no further than The Last Door. And play both seasons chronologically.
+
+Season 2 seems to be a definite finale to the storyline that began in Season 1 (of course, with possible new games set in the same universe) and answers all the questions that needed answers, without ruining the unspeakbleness of horrors you encounter, leaving them still beyond your understanding. The story feels trailing off guidelessly at times, unlike Season 1, where it always felt like it was more bits of the same story. But it's still interesting, told in a great way that mixes story and puzzle bits without breaking the pace all that much. There are few moments where I felt that I was starting to wonder aimlessly not noticing a necessary item/dialogue trigger to move the game forward, but those moments were rare and didn't ruin the experience in any way. There were also several simple non-game-breaking bugs that will probably get fixed soon. With only big complaint remaining from the previous Season - that you can't really skip scenes if you're replaying the episode and want to find something you might've missed or just to re-experience specific moments. Still, amazing atmospheric horror story game.
+--------------------------------------------------------------------------------
+Game: steam_reviews/409720_BioShock2Remastered.json
+Review:
+I know that a lot of people complain about the Remaster. But honestly, I encountered no problems; and I'm playing on a very standard gaming PC. But I am perhaps not as demanding as other players. Anyways, the story is brilliant and the gameplay satisfying, as is expected from a Bioshock title. I'll admit the DLC packs more of an emotional punch than the base game, but the game still has that wonderful blend of Lovecraft, Kafka and Verne to keep the player excited and curious. I hear that there is a Bioshock 4 in the works, so until then I would suggest playing through both Remasters and Infinite.
+--------------------------------------------------------------------------------
+Game: steam_reviews/437250_AHouseofManyDoors.json
+Review:
+To me it's clear that [i]A House of Many Doors[/i] is a title worth recommending. It's a weird, textheavy RPG in a kafka- and lovecraft-esque universe filled with odd characters and locations and merges mechanics from textadventures, roguelights and turn based strategy. The writing is reasonably strong and has a few unique ideas tossed in. It comes with a few caveats though, and one can't avoid comparisons to the tonally and mechanically very similar [i]Sunless Sea[/i] (I heard that some of the Failbetter games devs helped out a bit with this one) as well as other games like [i]FTL - Faster Than Light[/i]. 
+
+So let us pull out the sting before we talk about the good stuff.
+
+It is not quite as polished as the previously mentioned titles. The map for example slows down the framerate significantly. the interface is a bit of a mess (to be fair, same goes for [i]Sunless Sea[/i]) and typos and grammatical errors are frequent enough to bother me a wee bit. It also has a habit of stepping on its own toes in an attempt to improve some of the issues present in [i]Sunless Sea[/i]. It shows nowhere more strongly than in the way it handles map traversal. You see: in SS, traversing the Unterzee is slow, grueling and dangerous. AHoMD in comparison ups the tempo, strength and maneuverability of its craft and is more forgiving with its resources than SS, but loses some of the tension that hammers home the fragility of your vessel and the cruelty of the environment. To me, this makes the traversal through The House actually more tedious than cruising through the Unterzee, even though it is much shorter. Not helping are the repeating and oftentimes samey looking rooms of the house and the overall less vibrant setdesigns. Personally I also think that the writing here isn't [i]quite[/i] as strong and varied as in SS. It is by no means bad though.
+
+So, now that's out of my system, I can talk about the improvements over its spiritual predecessor.
+
+Personally, I think the sanity system is much better visualized in this game. In SS, decreasing sanity would change the music and trigger appropriate events, but that was it for the most part. AHoMD is a bit more creative in that regard. The music changes as well, but also puts details like font changes and a glitchy hud in the mix. Those are small details, but they add a lot of atmosphere. 
+The combat, while being a rather clunky reimagening of FTL, is also more interesting and demanding than just cruising around in circles and pressing a button.
+But the biggest improvement are the interactions with your crewmembers. SS had those as well, but the ways you could interact with them were rather limited and required often a specific items or events. AHoMD gives you way more options to chatter with your simply but solidly written crewmates. Your various relationships with them can also trigger special events and overall give you a reason to stick with your statswise rather rubbish startercrew.
+
+tl;dr:
+
+[i]A House of Many Doors[/i] is a very ambitious reimagening of [i]Sunless Sea[/i]. While it doesn't quite stick the landing mechanically and writingwise, its take on the formula is certainly refreshing and brings some welcome changes. 
+If you haven't played the title from Failbetter Games and can deal with a few kinks, I can recommend this game without hesitation. 
+
+--------------------------------------------------------------------------------
+Game: steam_reviews/461890_NORTH.json
+Review:
+alien landscapes,
+brutalist lovecraftian architecture,
+minimalist kafkaesque gameplay
+heavy-handed political metaphor
+10/10 would play again
+--------------------------------------------------------------------------------
+Game: steam_reviews/505230_Pathologic2.json
+Review:
+[h1][i]All great literature is one of two stories; a man goes on a journey or a stranger comes to town[/i] - Leo Tolstoy[/h1] 
+
+[b]Pathologic 2 is a merger between psychological horror, Kafkaesque hoplessness, Futuristic Orwellian Dystopias sprinkled with a little bit of Lovecraft's "from beyond" Mythos.[/b]
+
+Weather you love reading literature or not, this game is a depression and despair-inducing experience.
+
+[b]STORY / LORE[/b]
+
+Pathologic 2 takes place in one Artemy Burakh, the protagonist's, home town. Amid an apparently brutal war that is exhausting the country from resources they could dispatch to the town, Artemy is lucky to catch one of the very few trains that depart to this town.
+
+As Burakh arrives on the town, after being summoned by his father with a letter, he is ambushed by locals mistaking him for a potential murderer. Artemy soon learns that his father and Simon Kain, two prominent elders, have been murdered on the day of his arrival. A manhunt ensues with several casualties and scapegoats occurring during the chaos of investigating for the murderer. Artemy is scapegoated by many, including the governor as the murderer of his father. This mania cools off the following two days as the dubious evidence against Burakh is slowly dismantled and his name is cleared amid a desperate need for someone to replace Burakh the Elder.
+
+
+[b]GAMEPLAY[/b]
+
+Pathologic 2 has no heavy emphasis on gameplay mechanics and the gameplay is a practical, simple and straight-to-business first person & inventory model.
+
+You have several stat bars, a health bar, an exhaustion bar that determines how long you can remain awake before falling asleep (sleep cycles are 5 hours max), a hunger bar, a stamina/thirst bar and an immunity bar that if depleted you risk being infected by a particular disease, this disease is a one of the cores of the story and the game revolves around it.
+
+You play in first-person. Several weapons ranging from lockpicks to revolves and shotguns are usable. There is an inventory system and in-game currency. You can rob people, loot, break into houses, pick locks, kill people and loot them (of their worldly possessions and their organs, flesh and blood). You can either navigate the town on-foot or use "fingernail" items which you can give to Kindred ones (NPC's) who will transport you on-boat to various locations around the town.
+
+
+[b]Carpe Diem (Seize the Day) - Latin proverb[/b]
+
+In Pathologic 2, you will very soon learn that the clock is [i]ticking[/i]. Tick, Tock, Tick, Tock. And if you don't make the best use of those ticks and tocks, you'll miss alot of events and errands and stuff and people to take care of, you'll find yourself in the worst possible place with the worst possible timing, as thus, the gameplay in Pathologic 2 can require [i]and[/i] teach you quite a bit about time-management and resource optimisation.
+
+[b]PERFORMANCE AND VISUALS[/b]
+
+Pathologic 2 has no heavy emphasis on visuals, the developers seem to be financially gated and can only produce so much. Despite this the game can have pretty spots on high graphics and has very good anti-aliasing, decent lighting and very high-quality faces to the NPC's and characters of the in-game world. The performance sometimes does leave something to be desired. My computer is running a GTX 1080Ti - Ryzen 5 1600x and 16GB of 3200Mhz RAM. The framerate hovers between 50-40 most of the game, but the funny thing is that if you enter a closed space such as a building, it will immediately dip to 30 and go below at occasions.
+
+
+[b]Verdict: 9/10[/b]
+
+Pathologic 2 is an extremely creative and unique setting with alot of attention, thought and innovation put into it and it's various details. The world crafting is on-point The game is a story-rich experience that at times makes you want to just gauge your eyes out from the desperation, as no matter how hard you try to save people and unravel mysteries and visit people you care for, [b]in the end you can't save everyone.[/b]
+--------------------------------------------------------------------------------
+Game: steam_reviews/568930_TheLandofPain.json
+Review:
+Pro:
+----------
+- sehr gute grafische Präsentation
+- großteils spannende Atmosphäre
+- etwas Lore
+- interessantes Setting
+- annehmbare Story
+- gute Soundkulisse & ganz ordentlicher Soundtrack
+- akzeptables Pacing 
+- gute Hilfestellungen vom Spiel
+- ich hatte keine Bugs
+
+Kontra:
+----------
+- etwas grobe Assets
+- keinerlei Sprachausgabe 
+- sehr durchwachsenes Rätseldesign
+- uninteressantes & etwas nerviges Monster 
+- Wälder, Höhlen, Wälder, Höhlen
+- etwas unbeholfene Einbindung von Lovecraft
+- etwas kurz & ein eher unbefriedigendes Ende
+- geringer Wiederspielwert
+- ein paar Übersetzungsfehler
+
+System:
+----------
+- Win 10 64 Bit
+- Ryzen 7 2700x
+- RTX 2070
+- 16 GB RAM
+- Soundkarte ASUS Xonar DGX
+- Teufel Concept C 200 2.1
+
+"The Land of Pain" ist einer dieser Titel, bei dem es recht viel zu kritisieren gibt, sich aber auch gleichzeitig nicht als wirklich schlechtes Spiel entpuppt, was das Ganze zu einem ziemlich paradoxen Erlebnis macht. 
+
+Zuallererst fällt natürlich auf, wie gut das Spiel im direkten Vergleich mit gleichwertigen Titeln aussieht. Dank der CryEngine werden Landschaften & Wälder großteils hervorragend präsentiert und die tolle Beleuchtung sorgt für eine schaurig-schöne Atmosphäre. Atmosphärisch wirken auch der sich gut ins Setting einfügende Soundtrack und das Sounddesign, welches sich durchaus auf Augenhöhe mit einigen Titeln aus dem Hause Frictional Games bewegt. Top!
+
+Sobald man die Wälder verlässt, schwächt sich dieser wirklich gute Ersteindruck jedoch deutlich ab, denn so toll wie die Außenbereiche auch aussehen mögen, so ganz können die Innenareale & die Assets da nicht mithalten. Vor allem die Indoor-Assets wie Möbel, Türen & Haushaltsgegenstände wirken teilweise doch recht grob und haben mich immer wieder an das technische Grundgerüst des knapp neun Jahre älteren "The Dark Mod" erinnert. 
+Wie dem auch sei, das technische Gesamtkonstrukt bleibt trotzdem eine Wucht und ich finde es absolut beeindruckend, was der Entwickler hier auf die Beine gestellt hat. Ich ziehe meinen Hut vor Alessandro Guzzo, denn solch ein Projekt solo zu realisieren erfordert sehr viel Talent, Planung & Sitzfleisch.
+
+The Land of Pain spielt sich im Großen und Ganzen deckungsgleich mit den vielen, vielen anderen First-Person Adventures, die auf Steam oder itch.io verfügbar sind und zeigt deutliche Parallelen zu einigen Walking Simulator Games da draußen, was ja per se erstmal nichts schlechtes heißen muss, da in Spielen derlei Art meiner Meinung nach oft viel Potential steckt. Ein Potential, dass The Land of Pain nicht ganz ausschöpft, das Spiel schafft es aber trotzdem, eine großteils gute, fast schon kafkaeske Atmosphäre zu erzeugen. Man fragt sich ständig, was wohl passieren wird, wenn ich dieses Haus oder oder die Höhle da betrete oder was mich hinter der nächsten Anhöhe erwarten wird. Im Großen und Ganzen ist dieser Teil des Spiels sehr gut gelungen.
+
+In klassischer Adventure-Manier wollen dabei Aufgaben erfüllt & Probleme gelöst werden, das Rätseldesign beschränkt sich jedoch hauptsächlich auf das Finden von Gegenständen, die dann wiederum irgendwo eingesetzt oder "verbraucht" werden können, was aber auch bedeutet, dass man durchaus mal mit der berühmt-berüchtigten "Adventure-Logik", also das spezifische Lösen von Problemen in einer bestimmten Reihenfolge, konfrontiert werden kann, was, trotz einer Hilfefunktion, für Frustmomente und nervige Laufwege sorgen kann. Besonders hier greift meiner Meinung nach wieder der Umstand, dass man im Hinterkopf behalten sollte, dass es sich hier um ein Ein-Mann-Projekt handelt und dafür geht das Rätseldesign dann doch wieder mehr oder weniger in Ordnung, obwohl es unbestritten sein sollte, dass hier Verbesserungspotential besteht. 
+
+Es wird relativ viel gelaufen, die Areale sind meistens weitläufig designt worden und auch das ein oder andere belanglose Secret lässt sich entdecken, nur hätte ich mir persönlich doch etwas mehr Abwechslung gewünscht. Irgendwann hatte ich mich nämlich an den ganzen Wäldern & Höhlen sattgesehen und auch die gefühlt siebte gruselig beleuchtete Cthulhu-Büste konnte mich nicht mehr schocken. So schön die Spielwelt auch sein mag, ich kann mich nicht wirklich an einen richtigen "Wow-Moment" erinnern, der mir prägend im Gedächtnis geblieben ist, weil alles irgendwann ineinander überzugehen zu scheint. Für ein Ein-Mann-Projekt ist das Kritik auf hohem Niveau, das ist mir bewusst und doch sollte man The Land of Pain einmal selber erlebt haben, um zu verstehen, dass wirklich viel Wald in diesem Spiel steckt. 
+
+So gar nicht gefallen hat mir dagegen das Monster. Das Monster spielt keine wirklich zentrale Rolle, es erfüllt aber seinen Zweck und es gibt ein, zwei spannende Verfolgungsjagden, nur ist es in den restlichen Auftritten, welches es hat, so nervig, dass man sich wünscht, es nie wieder sehen zu müssen. Simples weglaufen wäre an sich ok, vergleichbare Spiele präsentieren ihr Monster auch nicht anders, nur ist hier so, dass das Viech ab und zu in der Nähe oder direkt vor der Spielfigur spawnt, was meistens einen Instadeath nach sich zieht. Abseits davon ist das Monster überhaupt nicht interessant und mir erschließt sich nicht ganz, inwiefern sich solch ein blödes Hui Buh Gespenst in das Lovecraft-Setting einfügen soll. 
+
+Apropos Lovecraft-Setting: Das Setting geht an sich in Ordnung und bringt eine Handvoll interessanter Ideen mit, nur sollte man nicht mit einer Blockbuster-Erwartungshaltung an das Spiel rangehen. Ein-Mann-Entwicklungen haben nun mal das Problem, dass sie oft keine wirklich durchdachte Story besitzen, einige wenige Vorzeigetitel mal ausgenommen. Der Entwickler gibt sich redlich Mühe, sein Setting und die Story dahinter so gut es geht zu präsentieren, dem Spiel fehlt es dann aber doch irgendwie an NPCs oder etwas Sprachausgabe. 
+
+Auch das sich das Spiel Lovecraft auf die Fahne schreibt, wirkt eher wie ein Mittel zum Zweck. Ein glaubwürdiges Lovecraft-Setting zu entwickeln bedeutet halt mehr, als Ziggurats, Chtulhu & geheimnisvolle Gerätschaften in sein Spiel zu packen, etwas, was die Entwickler von "Amnesia: The Dark Descent", "Darkest Dungeon" & auch "Darkwood" verstanden haben und ich hier leider nicht wirklich wiederfinde, was dem Spiel insgesamt mehr schadet, als es Vorteile mit sich bringt. 
+
+Wie eingehen bereits erwähnt, gibt es von meiner Seite her viel an The Land of Pain zu kritisieren. Wäre das Spiel von einem Entwicklerstudio + Publisher entwickelt & veröffentlicht worden, ich hätte einen Daumen nach unten vergeben. Da es sich hier aber um ein an sich grundehrliches Ein-Mann-Projekt für wenig Geld handelt, empfehle ich das Spiel weiter. Im Sale kann man The Land of Pain durchaus mal mitnehmen und jetzt zu Halloween ist eh der richtige Zeitpunkt für derlei Spiele gekommen. 
+
+Für die Zukunft bin ich gespannt, ob und inwiefern sich der Entwickler mit "The Alien Cube" weiterentwickelt hat. 
+
+6/10
+--------------------------------------------------------------------------------
+Game: steam_reviews/796370_DesertofVice.json
+Review:
+Desert of Vice is a horror text adventure game with inspiration of Zork, Lovecraft and even some Kafka.
+
+While the game is not completly text-based, as it got both visual design and soundtrack, the gameplay is pure text where the game responds to your input. Just like in the olden days of adventure games!
+
+The game has an interesting storyline which doesn't tell you everything in the beginning, instead it lets you explore and find out things on your own. There are some hints, but most of the time you're left to yourself, your keyboard and the desert. There's also multiple endings which gives the game some replayability, especially since you're offered a lot of variation in doing things.
+
+I recommend this if you enjoy text adventures and eerie horror games, otherwise stay away. No jumpscares though!
+--------------------------------------------------------------------------------
+Game: steam_reviews/913740_WORLDOFHORROR.json
+Review:
+H. P. Lovecraft was a major influence on horror games from the very beginning but I always thought Junji Ito deserved some attention considering his unmatchable kafkaesque stories, hauntingly beautiful portrayals with visuals and disturbing technique to scare the reader. When I thought of how could one bring his works into a game, I was a bit scared because a regular visual novel would hardly ever add anything to his works and would a point and click adventure game really show his visuals thoroughly? This game is the perfect answer to my question: A PC98 inspired roguelike with influences from classic horror board games.
+--------------------------------------------------------------------------------
+Game: steam_reviews/964440_HellisOthers.json
+Review:
+2 MINUTES REVIEW
+[h1] "In the land of the blind, the one-eyed man is king" [/h1]
+
+Have you ever dreamt of an illegitimate son between Lovecraft and Max Payne? Well if so, stop dreaming, Hell is Others is exactly what you are looking: a dream that comes true, or, better, a nightmare that comes true!
+Just to be clear, the world of Hell is Others is strange, at least, almost all the characters seem crazy, kafkaesque, and their dialogues often sound meaningless. 
+The action takes place in a Lovecraftian world where blood is water and bullets are seeds; an insane reality where the hotel concierge is a big rabbit and the "Others" are monsters, exactly like you.
+At its core, the game is a top-down shooter/roguelike/RPG, but don't even try to think it's some kind of bullet hell. Here, every single bullet (especially during the ferocious PVP fights) can mark the difference between life and death. 
+It's a game of quotes, where the concierge-rabbit remind us that we are all pawns of Alice in Wonder(Border)land, or where the flickering lights before a PVP fight makes us feel like the last Highlander of this derailed world.
+That being said, can we consider "Hell is Others" a perfect game? No, no way, but it's perfectly imperfect, if you know what I mean. 
+It's one of those damned games that makes you say "Just another run" until your eyes are thin like cuts.
+
+Pros:
+- A setting so sick and dark is a real... blessing
+- Impossible not to love the art style, simply perfect
+- The core gameplay systems are well-oiled and satisfying
+
+Cons:
+- We need different kind of quests, not only the fetchy ones;
+- What about new city zones with different gameplay rules?
+
+FINAL RATING: 7,5/10
+
+https://twitter.com/Hardcas84838987
+--------------------------------------------------------------------------------

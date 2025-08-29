@@ -1,0 +1,1217 @@
+Game: steam_reviews/1003120_Hitchhiker-AMysteryGame.json
+  Hitchhiker: 1
+  mystery.[/b: 1
+
+Game: steam_reviews/1025410_Metamorphosis.json
+  Gregor Samsa: 6
+  Ovid Works: 5
+  Josef: 4
+  Josef K: 2
+  Joseph: 2
+  Ovid: 2
+  /b: 1
+  Atm: 1
+  Audio: 1
+  Bugville: 1
+  Dark Corner: 1
+  Dishonored: 1
+  Du: 1
+  Egal: 1
+  Gamepad: 1
+  Garry Schyman: 1
+  Gregor: 1
+  Gregor’s: 1
+  Heartily: 1
+  Idk: 1
+  Interkosmos: 1
+  James Joyce: 1
+  Josef K.: 1
+  Joseph’s: 1
+  Lewis Carroll’s: 1
+  Literatur-Kenner: 1
+  Metamorphosis: 1
+  Mikolai: 1
+  Peter Kuper: 1
+  Pun: 1
+  Spider-Man: 1
+  Story: 1
+  Superb: 1
+  Tab: 1
+  Tower: 1
+  Uncle: 1
+  Very Weird: 1
+  archaic: 1
+  b]In: 1
+  design.[/b: 1
+  devs: 1
+  h1]📉Overall: 1
+  ww2: 1
+
+Game: steam_reviews/1034700_GRAY.json
+  Bukowski: 1
+
+Game: steam_reviews/1039940_HashihimeoftheOldBookTown.json
+  Magra: 2
+  Hashihime: 1
+  Ikuhara Kunihiko: 1
+  Kurosawa Rinko: 1
+  Kyusaku Yumeno: 1
+  Minakami: 1
+  Nyhaha: 1
+  Suzuki Seijun: 1
+  Tamamori: 1
+  Terayama Shuji: 1
+  Yoshiya Nobuko: 1
+  Yumeno Kyuusaku: 1
+  https://steamcommunity.com/sharedfiles/filedetails/?id=2118222576: 1
+
+Game: steam_reviews/1049410_Superliminal.json
+  Antichamber: 1
+  David Lynch: 1
+  devs: 1
+
+Game: steam_reviews/1064310_APlacefortheUnwilling.json
+  Dickens: 1
+  Judy: 1
+  Max Fleischer-esque: 1
+
+Game: steam_reviews/1072390_BirdGut.json
+  Pros: 1
+
+Game: steam_reviews/1074170_SELF.json
+  King: 1
+
+Game: steam_reviews/1082930_TheSignifierDirectorsCut.json
+  Frederick Russel: 1
+  Umgebungsrätsel: 1
+  grandios: 1
+
+Game: steam_reviews/1091500_Cyberpunk2077.json
+  Blade Runner: 1
+  Granted: 1
+  Jackie: 1
+  Johnny Silverhand: 1
+  Judy: 1
+  Keanu Reeves: 1
+  Said: 1
+  Said Gang Infestations: 1
+  Violent Gang: 1
+
+Game: steam_reviews/1101930_MonstersofLittleHaven.json
+  Murphy: 1
+
+Game: steam_reviews/1113000_Persona4Golden.json
+  Death: 1
+  Optimus: 1
+  Story: 1
+
+Game: steam_reviews/1118840_MynameisYouanditstheonlyunusualthinginmylife.json
+  Alexander Grin: 1
+  P. S.: 1
+  QoL: 1
+
+Game: steam_reviews/1128920_EVERSPACE2.json
+  Stationsmenus: 1
+
+Game: steam_reviews/113200_TheBindingofIsaac.json
+  Flash: 1
+  b]In: 1
+
+Game: steam_reviews/1160220_ParadiseKiller.json
+  Danganronpa: 2
+  Moon: 1
+  Paradise Killer: 1
+  Phoenix Wright: 1
+
+Game: steam_reviews/1166290_DeathandTaxes.json
+  Pros: 1
+
+Game: steam_reviews/1172620_SeaofThieves2023Edition.json
+  Mann: 1
+  meinem Crush: 1
+
+Game: steam_reviews/1172650_INDUSTRIA.json
+  Gegner: 1
+  Horrorelemente: 1
+  Walter: 1
+  Wortes: 1
+
+Game: steam_reviews/1186740_KyleisFamousCompleteEdition.json
+  Achievement Hunters: 1
+  DLC: 1
+  Dev: 1
+  Famous: 1
+  Famous COMPLETE: 1
+  Kyle: 1
+  Library: 1
+  Library Expanders: 1
+  Terry Pratchet: 1
+  Twitch: 1
+
+Game: steam_reviews/1196590_ResidentEvilVillage.json
+  Dante: 1
+  RE4: 1
+  RE9: 1
+
+Game: steam_reviews/1212400_HeroinesofSwordsSpells.json
+  Dostoevsky: 1
+  Robert Asprin Myth: 1
+
+Game: steam_reviews/12210_GrandTheftAutoIVTheCompleteEdition.json
+  Vorpx: 1
+
+Game: steam_reviews/1245620_ELDENRING.json
+  Alexander the Great: 1
+  Bach: 1
+  Elden Ring: 1
+  Francis Drake: 1
+  Fred Astaire: 1
+  Fühlt: 1
+  J.R.R. Tolkien: 1
+  John Williams: 1
+  Kasparov: 1
+  Marx: 1
+  Shakespeare: 1
+  Trifft: 1
+  Van Gogh: 1
+
+Game: steam_reviews/1259960_TheMetamorphosis.json
+  Pros: 1
+
+Game: steam_reviews/1271050_Shrine.json
+  Salad Fingers: 1
+
+Game: steam_reviews/1271400_Adios.json
+  Mischief: 1
+
+Game: steam_reviews/1281800_SamsaraRoom.json
+  Gregor Samsa: 1
+
+Game: steam_reviews/1285670_PostVoid.json
+  Doom: 1
+  Keep Killing[/h2: 1
+  gore: 1
+
+Game: steam_reviews/1286830_STARWARSTheOldRepublic.json
+  Origin: 1
+
+Game: steam_reviews/1292940_CubeEscapeCollection.json
+  Dale Cooper: 1
+  Dale Vandermeer: 1
+  David Lynch’s: 1
+  Laura Palmer: 1
+  Laura Vanderboom: 1
+
+Game: steam_reviews/1297300_TheShore.json
+  Andrew: 1
+  https://steamcommunity.com/sharedfiles/filedetails/?id=2415777972: 1
+
+Game: steam_reviews/1343400_RuneScape.json
+  Jagex: 1
+
+Game: steam_reviews/1369520_Strangeland.json
+  April Ryan: 1
+  Azriel Odin: 1
+  Bates: 1
+  Edgar Allen Poe: 1
+  H.R. Giger: 1
+  Harlan Ellison: 1
+  Mark Yohalem: 1
+  Ray Bradbury: 1
+  Shakespeare: 1
+  Spanos: 1
+  Victor Pflug: 1
+  Victoria McPherson: 1
+  devs: 1
+  spoiler]In: 1
+
+Game: steam_reviews/1381980_MOTHER.json
+  Good Ideas: 1
+
+Game: steam_reviews/1392820_Milkinsideabagofmilkinsideabagofmilk.json
+  David Lynch: 1
+  Kobo Abe: 1
+
+Game: steam_reviews/1443200_Classof09.json
+  Nicole: 1
+  SBN3: 1
+
+Game: steam_reviews/1449920_GRUNND.json
+  Arial: 1
+
+Game: steam_reviews/1520380_HALFDEAD3.json
+  Squid Game: 1
+
+Game: steam_reviews/1592540_Loretta.json
+  Fallout: 1
+
+Game: steam_reviews/1603980_IfOnAWintersNightFourTravelers.json
+  Edgar Allan Poe: 1
+  Horror: 1
+  Mary Shelley: 1
+  there´s: 1
+
+Game: steam_reviews/1612920_NIGHTSLINK.json
+  Wherein: 1
+
+Game: steam_reviews/1684510_ThePlaneEffectPrologue.json
+  Beholder 2: 1
+
+Game: steam_reviews/1697700_WhosLila.json
+  Dreamer: 1
+  Ferris: 1
+  Jungian: 1
+  Laura Palmer: 1
+  Lawrence: 1
+  Lila: 1
+  Lila?[/i][/b: 1
+  Tanya Kennedy: 1
+  Twin Peaks: 1
+  Waking: 1
+  Will: 1
+  William: 1
+  https://steamcommunity.com/sharedfiles/filedetails/?id=2933159586: 1
+
+Game: steam_reviews/1725640_Sudocats.json
+  Sudoku: 1
+
+Game: steam_reviews/17410_MirrorsEdge.json
+  Faith: 1
+
+Game: steam_reviews/1776160_YouWillNotRemain.json
+  Pixel: 1
+
+Game: steam_reviews/1835830_DeadEndAegis.json
+  Gore: 1
+
+Game: steam_reviews/1849000_SEXwithHITLER.json
+  Führer: 1
+  Hitler: 1
+
+Game: steam_reviews/1902850_DreamsintheWitchHouse.json
+  Walter: 1
+
+Game: steam_reviews/1949740_BananaShooter.json
+  Dostoiévski: 1
+
+Game: steam_reviews/1973530_LimbusCompany.json
+  Azur Lane: 1
+  Dante: 1
+  Gacha: 1
+  Korean Poem: 1
+  Library: 1
+  LoR: 1
+  Tipheret: 1
+  Vergil: 1
+  th]🟨 Miscellaneous: 1
+  ❌ Narrative: 1
+
+Game: steam_reviews/1998340_LabyrinthofGalleriaTheMoonSociety.json
+  David Lynch: 1
+  Etrian Odyssey: 1
+  Eureka: 1
+  Martha: 1
+  Nier Automata: 1
+  Persona Q: 1
+
+Game: steam_reviews/2021910_FPSChess.json
+  Yang: 1
+  Yin: 1
+
+Game: steam_reviews/208650_BatmanArkhamKnight.json
+  Botmong: 1
+
+Game: steam_reviews/2091960_TheUtilityRoom.json
+  Dali: 1
+  Einstein: 1
+  Greg: 1
+  René Magritte: 1
+  bin: 1
+
+Game: steam_reviews/213610_SonicAdventure2.json
+  Eggman: 2
+  Jamie Hedgehog: 2
+  Shigeru Miyamoto: 2
+  Sonic T. Hedgehog: 2
+
+Game: steam_reviews/219150_HotlineMiami.json
+  Hotline Miami: 1
+
+Game: steam_reviews/219890_Antichamber.json
+  The Stanley Parable: 1
+
+Game: steam_reviews/220440_DmCDevilMayCry.json
+  dick': 1
+
+Game: steam_reviews/221100_DayZ.json
+  DayZ: 1
+  devs: 1
+
+Game: steam_reviews/2211730_KILLBUG.json
+  Devil Daggers: 1
+  Ultrakill: 1
+
+Game: steam_reviews/221910_TheStanleyParable.json
+  Davey Wreden: 1
+  Dear Esther: 1
+  Douglas Adams: 1
+  Gilliam: 1
+  Kevan Brighting.: 1
+  Stan Lee: 1
+  Stanley: 1
+  Stanley Story: 1
+  Terry Gilliam: 1
+  The Stanley Story: 1
+  William Pugh: 1
+
+Game: steam_reviews/222160_HamletortheLastGamewithoutMMORPGFeaturesShadersandProductPlacement.json
+  Denis Galanin: 1
+  Shakespeare: 1
+
+Game: steam_reviews/227000_Primordia.json
+  Crispin: 1
+
+Game: steam_reviews/230840_Daylight.json
+  Daylight: 1
+  Nichtsdestotrotz: 1
+
+Game: steam_reviews/231200_KentuckyRouteZeroPCEdition.json
+  Arthur Miller: 1
+  David Lynch: 1
+  Dear Esther: 1
+  Ethan Carter: 1
+  Eugene O'Niell: 1
+  Fred Chappell: 1
+  Gabriel Garcia Marquez: 1
+  Lynch: 1
+  Murakami: 1
+  Robert Frost: 1
+  Samuel Beckett: 1
+  Steinbeck: 1
+  The Moon Sliver: 1
+  Tom Stoppard: 1
+  Twin Peaks: 1
+  William Faulkner: 1
+
+Game: steam_reviews/233370_TheRaven-LegacyofaMasterThief.json
+  Anachronisms: 1
+  Cleopatra: 1
+  Constable Anton Jakob Zellner: 1
+  DiConti: 1
+  Mayers: 1
+  Oscar: 1
+  Raven: 1
+  Steam: 1
+  Zellner: 1
+  lorem ipsum: 1
+
+Game: steam_reviews/234940_The39Steps.json
+  Holmes: 2
+  James Bond: 2
+  John Buchan: 2
+  Richard Hanny: 2
+
+Game: steam_reviews/236390_WarThunder.json
+  Gaijin: 1
+  Naval Arcade: 1
+  PT-76s: 1
+  T-34s: 1
+  War Thunder: 1
+  max: 1
+
+Game: steam_reviews/238320_Outlast.json
+  Amnesia: 1
+  Found Footage: 1
+  Jumpscares: 1
+  Kraft: 1
+  Outlast: 1
+  Szenenelemente: 1
+  in's Bild: 1
+
+Game: steam_reviews/239030_PapersPlease.json
+  Orwellian: 1
+  Slavic Transexual Smugglers: 1
+
+Game: steam_reviews/2400_TheShipMurderParty.json
+  Reviews: 1
+
+Game: steam_reviews/240720_GettingOverItwithBennettFoddy.json
+  Haruki Murakami: 1
+
+Game: steam_reviews/246720_WaywardManor.json
+  Neil Gaiman: 1
+
+Game: steam_reviews/247660_DeadlyPremonitionTheDirectorsCut.json
+  Swery65: 1
+  Twin Peaks: 1
+  a David Lynch: 1
+
+Game: steam_reviews/250380_Knock-knock.json
+  Du: 1
+  Gregor Samsas: 1
+  Poe: 1
+
+Game: steam_reviews/250600_ThePlan.json
+  Dostoyevsky: 1
+
+Game: steam_reviews/250900_TheBindingofIsaacRebirth.json
+  Deeply: 1
+  Edgar Allan Poe: 1
+  Isaac: 1
+  Lewis Carroll: 1
+
+Game: steam_reviews/253110_TheCatLady.json
+  Death: 1
+  Liz: 1
+  Mitzi: 1
+  Susan: 1
+
+Game: steam_reviews/255710_CitiesSkylines.json
+  Residential: 1
+
+Game: steam_reviews/255960_BadMojoRedux.json
+  Sanitarium: 1
+  devs: 1
+
+Game: steam_reviews/261110_KillerisDead-NightmareEdition.json
+  Dante: 1
+  Frank Miller: 1
+  Maurits Escher: 1
+
+Game: steam_reviews/261510_TeslaEffectATexMurphyAdventure.json
+  Chandler Avenue: 1
+  Tex Murphy: 1
+
+Game: steam_reviews/262940_BrokenSword5-theSerpentsCurse.json
+  Alexander Schottky: 1
+  Baphomets: 1
+  Erfreulich: 1
+  Francos Faschisten: 1
+  Franziska Pigulla: 1
+  George: 1
+  George Stobbart: 1
+  Hintergründe: 1
+  Kunstraub: 1
+  La Maledicció: 1
+  Moue: 1
+  Navet: 1
+  Nico: 1
+  Nico Collard: 1
+  Nicole: 1
+  Petra Konradi: 1
+  https://www.youtube.com/watch?v=pCI7TTunQV4: 1
+
+Game: steam_reviews/263680_UnearthedTrailofIbnBattuta-Episode1-GoldEdition.json
+  Faris Jawad: 1
+  Ibn Battuta: 1
+  Mac: 1
+  Nathan Drake: 1
+  Uncharted: 1
+  Unearthed: 1
+
+Game: steam_reviews/265690_NaissanceE.json
+  Addendum: 1
+  Hm: 1
+  Lichter: 1
+  Lucy: 1
+  Tsutomu Nihei: 1
+
+Game: steam_reviews/265930_GoatSimulator.json
+  Atticus Ross: 1
+  Carl Sagan & Stephen Hawking: 1
+  Eric Roberts/10 Replay Value: 1
+  Jodorowsky: 1
+  John Williams: 1
+  Joyce: 1
+  Scholars: 1
+  Shakespeare: 1
+
+Game: steam_reviews/26800_Braid.json
+  Braid: 1
+
+Game: steam_reviews/270170_DepressionQuest.json
+  David Foster Wallace: 1
+
+Game: steam_reviews/271590_GrandTheftAutoV.json
+  Cayo Perico: 1
+  Hoo: 1
+  Rockstar: 1
+  Rockstar Support: 1
+
+Game: steam_reviews/274170_HotlineMiami2WrongNumber.json
+  Evan: 1
+  Hotline Miami 2: 1
+
+Game: steam_reviews/285110_GearCity.json
+  Aeromogul: 1
+  Eric: 1
+
+Game: steam_reviews/287290_ResidentEvilRevelations2.json
+  Barry: 8
+  Claire: 8
+  Moira: 8
+  Barry Burton: 2
+  Claire Redfield: 2
+  Gegner: 2
+  Moira Burton: 2
+  RE4: 2
+  Raid Mode: 2
+  Revelations: 2
+  schick: 2
+  Albert: 1
+  Albert Wesker: 1
+  Alex: 1
+  Alex Wesker: 1
+  Alle Gegner: 1
+  Battle Royale: 1
+  Capcom: 1
+  Chris Redfield: 1
+  Claire Kampagne: 1
+  Controller: 1
+  Dante Alighieri: 1
+  Greift: 1
+  Hab: 1
+  Insect Larva: 1
+  Insect Larvae: 1
+  Jupp: 1
+  Lotties Outfit: 1
+  Moiras Kampagne: 1
+  Mouse: 1
+  Mutant Pedro: 1
+  Natalia Korda: 1
+  Natalias Extra-Episode: 1
+  Natalias Kräfte: 1
+  Nein: 1
+  Online Coop: 1
+  PROS: 1
+  Pyramid Head: 1
+  Raid: 1
+  Raid Mode[/b: 1
+  Raid Moduses: 1
+  Resi: 1
+  Resi Revelations: 1
+  Silent Hill: 1
+  Stick: 1
+  Story: 1
+  Survival Horror: 1
+  Taschenlampe: 1
+  Teufel: 1
+  Thief: 1
+  Tower: 1
+  Urban Ninja und Rodeo: 1
+  Xonar DGX: 1
+  a Raid Mode: 1
+  dogwater controls: 1
+  h1]9: 1
+  h1]Throwback Map: 1
+  max: 1
+  moira: 1
+  td]: 1
+  td]❌Con’s[/td: 1
+  td]🎭: 1
+  td]🏆: 1
+
+Game: steam_reviews/287980_MiniMetro.json
+  Shinkansen: 1
+
+Game: steam_reviews/288930_TheCharnelHouseTrilogy.json
+  oO: 1
+
+Game: steam_reviews/292030_TheWitcher3WildHunt.json
+  Gaunter: 1
+  Geralt: 1
+  Main Storyline: 1
+  Olgierd von Everec: 1
+  Toussaint: 1
+  the Man of Glass: 1
+
+Game: steam_reviews/292930_BlackMirrorI.json
+  Jesus Christ: 1
+  Nah: 1
+  Oliver Twist: 1
+
+Game: steam_reviews/297350_TheOldCityLeviathan.json
+  Giorgio de Chirico: 1
+
+Game: steam_reviews/300570_Infinifactory.json
+  Wiederspielwert: 1
+
+Game: steam_reviews/303210_TheBeginnersGuide.json
+  Beginner: 2
+  Coda: 1
+  Davey Wreden: 1
+  Davy Wreden: 1
+  Moon: 1
+  Salvador Dali: 1
+  Stanley: 1
+  Stanley Parable: 1
+  Story: 1
+  the Stanley Parable: 1
+
+Game: steam_reviews/304430_INSIDE.json
+  Beautifully: 1
+
+Game: steam_reviews/304650_SUNLESSSEA.json
+  Bs: 1
+  Bukowsky: 1
+  Charles Baudelaire: 1
+  Dostoïevsky: 1
+  Emily Dickinson: 1
+  Failbetter: 1
+  Fallen London: 1
+  HG Wells: 1
+  Hemingway: 1
+  Hoffmann: 1
+  Invisible Man: 1
+  Jarry: 1
+  La Peur: 1
+  Mary Shelley: 1
+  Mathieu Triclos: 1
+  Maupassant: 1
+  Moreau: 1
+  Roger Caillois: 1
+  Schiele: 1
+  Sunless Skies: 1
+  Theophile Gauthier: 1
+  Videopac: 1
+
+Game: steam_reviews/305620_TheLongDark.json
+  Dostoevski: 1
+
+Game: steam_reviews/311240_ZeroEscapeZeroTimeDilemma.json
+  Stephen King: 1
+
+Game: steam_reviews/335670_LISAThePainful.json
+  Brad: 1
+  Brad Armstrong: 1
+
+Game: steam_reviews/346250_TheOldTree.json
+  Comicwelt: 1
+
+Game: steam_reviews/34900_BadRatstheRatsRevenge.json
+  Bad Rats: 1
+  Bat: 1
+  Da Vinci: 1
+  Gregor Samsa: 1
+
+Game: steam_reviews/35140_BatmanArkhamAsylumGameoftheYearEdition.json
+  Batman: 1
+  But: 1
+  It's super: 1
+  Wait: 1
+  Well: 1
+  especially when brawling: 1
+  hour: 1
+  really me: 1
+  since I'm: 1
+  since you can't: 1
+
+Game: steam_reviews/352550_UrbanEmpire.json
+  Francis Underwood: 1
+  K.: 1
+  Null Wuselfaktor: 1
+  Urban Empire: 1
+
+Game: steam_reviews/356400_Thumper.json
+  Thumper: 1
+  Trent Reznor: 1
+
+Game: steam_reviews/35700_TrineEnchantedEdition.json
+  Furious: 1
+  Ronan: 1
+  devs: 1
+
+Game: steam_reviews/359320_EliteDangerous.json
+  Combine: 1
+  Robert De Niro: 1
+
+Game: steam_reviews/359580_UncannyValley.json
+  Buck: 1
+  David Cage: 1
+  Tom: 1
+  Uncanny Valley: 1
+
+Game: steam_reviews/366910_TheLongJourneyHome.json
+  Anna: 1
+  Sega Genesis: 1
+
+Game: steam_reviews/367520_HollowKnight.json
+  Christopher Larkin: 1
+  Hollow Knight: 1
+  Mossbag: 1
+
+Game: steam_reviews/374030_Virginia.json
+  Coen: 1
+  Humble Bundle: 1
+  Poe: 1
+  Twin Peaks: 1
+
+Game: steam_reviews/377160_Fallout4.json
+  Fallout 4: 1
+  Luck: 1
+  Piper: 1
+  Preston Garvey: 1
+  Valentine: 1
+  tarpaulin: 1
+
+Game: steam_reviews/384110_PathologicClassicHD.json
+  Bulgakov: 1
+  Changling: 1
+  Dostoyevsky: 1
+  Gustav Meyrink: 1
+  devs: 1
+
+Game: steam_reviews/384570_ZanzarahTheHiddenPortal.json
+  Anna’s: 1
+  Dein Anliegen: 1
+  Deine Kontaktaufnahme: 1
+  Deponia Doomsday: 1
+  Deponia The Puzzle: 1
+  Du: 1
+  Harvey Puzzle: 1
+  Harveys: 1
+  Hast Du: 1
+  Ken Follett: 1
+  Lieber: 1
+  Satinavs: 1
+
+Game: steam_reviews/385240_UltimateArena.json
+  Bernie Sanders: 1
+  Hitler: 1
+  Hulk Hogan: 1
+  Plato: 1
+  Rosa Parks: 1
+  Taylor Swift: 1
+  Ted Cruz: 1
+
+Game: steam_reviews/391720_LayersofFear2016.json
+  Stephen King: 1
+
+Game: steam_reviews/392280_TheFranzKafkaVideogame.json
+  Freud: 2
+  Sigmund Freud: 2
+  Twin Peaks: 2
+  ;): 1
+  Amanita: 1
+  Artstyle: 1
+  Bedrohliches: 1
+  Bugs Bunny: 1
+  Cassandra: 1
+  Daseins: 1
+  David Lynch: 1
+  Denis Galanin: 1
+  Der Geier: 1
+  Erudite: 1
+  Felice Bauer: 1
+  Fran Bow: 1
+  Franz K.: 1
+  Franz Kakfa: 1
+  Gemini Rue: 1
+  Geschehnissen: 1
+  Goblins: 1
+  Gregor: 1
+  Gregor Samsa: 1
+  Gregor Zamza: 1
+  Kinderniveau: 1
+  Layton: 1
+  Lewis Carroll: 1
+  Matisse: 1
+  McAfee: 1
+  Mein Fazit: 1
+  Meiner: 1
+  Merry Melodies: 1
+  Minispiele: 1
+  Momma: 1
+  Monthy Python: 1
+  Murakami: 1
+  Person: 1
+  Riddles: 1
+  Robert Crumbs Comic: 1
+  Romero: 1
+  Rusty Lake: 1
+  Rätselfans: 1
+  Salvadore Dali: 1
+  Scheele: 1
+  Shakespeare: 1
+  Skurill: 1
+  Steven Soderberghs: 1
+  Story: 1
+  Strinberg: 1
+  Yuck: 1
+  artstyle: 1
+  b]My: 1
+  devs: 1
+  h1]Disclaimer: 1
+  h1]Long: 1
+  konkret: 1
+  lol Long: 1
+  shapes[/spoiler: 1
+  • Beautifully: 1
+
+Game: steam_reviews/395170_DISTRAINTDeluxeEdition.json
+  /$: 1
+  Jesse Makkonen: 1
+
+Game: steam_reviews/39690_ArcaniA.json
+  Ooh Great: 1
+  intro: 1
+  kinda: 1
+
+Game: steam_reviews/397270_AKissForThePetals-RememberingHowWeMet.json
+  Leopardi: 1
+  Pessoa: 1
+
+Game: steam_reviews/397900_BusinessTour-BoardGamewithOnlineMultiplayer.json
+  Drawn: 1
+  Exterminated: 1
+  Monopoly: 1
+  Orwellian: 1
+
+Game: steam_reviews/4000_GarrysMod.json
+  Osama bin Laden: 1
+  Zombie: 1
+
+Game: steam_reviews/400_Portal.json
+  Dmytri Andreyev: 1
+  Philip K. Dick: 1
+  Subliminal Mind Games: 1
+
+Game: steam_reviews/402530_TheLastDoorSeason2-CollectorsEdition.json
+  Edgar Poe: 1
+
+Game: steam_reviews/409720_BioShock2Remastered.json
+  Verne: 1
+
+Game: steam_reviews/417880_EverybodysGonetotheRapture.json
+  Philip K. D!ck: 1
+  i]Stanley: 1
+
+Game: steam_reviews/433750_TheGrandfather.json
+  :P: 1
+  Botanicula: 1
+  Grandfather: 1
+  Michael Haneke: 1
+
+Game: steam_reviews/435120_RustyLakeHotel.json
+  Pros: 1
+  Rusty Lake Hotel: 1
+
+Game: steam_reviews/437250_AHouseofManyDoors.json
+  Failbetter: 1
+  devs: 1
+
+Game: steam_reviews/438420_Zenith.json
+  Diablo: 1
+  Zenith: 1
+
+Game: steam_reviews/440_TeamFortress2.json
+  Valve: 1
+
+Game: steam_reviews/447530_VA-11Hall-ACyberpunkBartenderAction.json
+  Lesbian Simulator: 1
+
+Game: steam_reviews/461890_NORTH.json
+  Blade Runner-esque: 1
+  Foucault: 1
+  Lift: 1
+  Motherboard: 1
+  Spielerisch: 1
+
+Game: steam_reviews/466300_PlanescapeTormentEnhancedEdition.json
+  Blutfliegentalismane: 1
+  Boni: 1
+  Cant: 1
+  Gegner: 1
+  Hauptcharakters: 1
+  Holzkohletalismane: 1
+  Leichenfliegentalismane: 1
+  Setting: 1
+  Torment: 1
+
+Game: steam_reviews/47410_StrongholdKingdoms.json
+  Abtreiben Lasen: 1
+  Achja du Solltest: 1
+  Garnix: 1
+  Hallo Du: 1
+  Könnt: 1
+  Stronghold: 1
+  Tickets: 1
+  multi acounting: 1
+
+Game: steam_reviews/489830_TheElderScrollsVSkyrimSpecialEdition.json
+  Ludo: 1
+
+Game: steam_reviews/491950_OrwellKeepinganEyeOnYou.json
+  Addendum: 1
+  Mao: 1
+  Romanian Securitat: 1
+  Stasi: 1
+
+Game: steam_reviews/501300_WhatRemainsofEdithFinch.json
+  melancholy melodrama: 1
+
+Game: steam_reviews/501530_SturmFront-TheMutantWarbelEdition.json
+  Ken Griffey Jr.: 1
+  Orson Wells: 1
+
+Game: steam_reviews/504230_Celeste.json
+  Farewell: 1
+
+Game: steam_reviews/505230_Pathologic2.json
+  Artemy Burakh: 2
+  Aleksei German: 1
+  Andrei Tarkovsky: 1
+  Applebee: 1
+  Bulgakov: 1
+  Burakh: 1
+  Daniil Dankovsky: 1
+  David Lynch: 1
+  Dostoevsky: 1
+  Dostojewski: 1
+  Dostoyevsky: 1
+  Dylan Thomas: 1
+  Flowers: 1
+  Haruspex: 1
+  Kin: 1
+  Kobo Abe: 1
+  Murky: 1
+  Orwellian Dystopias: 1
+  Oyun: 1
+  P2: 1
+  Patrick Rothfuss: 1
+  Problem: 1
+  Random: 1
+  Simon Kain: 1
+  T.F. Powys: 1
+  T.S. Eliot: 1
+  The Ark Sakura: 1
+  Tick: 1
+  V.C. Andrews: 1
+  W.H. Auden: 1
+  intro: 1
+  max: 1
+
+Game: steam_reviews/524220_NieRAutomata.json
+  Automata: 1
+  Jean-Paul: 1
+  Nier: 1
+
+Game: steam_reviews/532110_RustyLakeRoots.json
+  Jump Scare: 1
+  Mein Fazit: 1
+
+Game: steam_reviews/550990_ViktoraSteampunkAdventure.json
+  Viktor: 2
+  Frankenstein: 1
+  Jekyll: 1
+  Linux: 1
+  Nicola Tesla: 1
+  kick button: 1
+
+Game: steam_reviews/552520_FarCry5.json
+  Tolstoy FFS: 1
+
+Game: steam_reviews/552620_ATOMRPGPost-apocalypticindiegame.json
+  Fallout: 1
+
+Game: steam_reviews/553640_ICEY.json
+  Icey: 1
+  icey: 1
+
+Game: steam_reviews/568930_TheLandofPain.json
+  Alessandro Guzzo: 1
+  Amnesia: 1
+  Apropos Lovecraft-Setting: 1
+  Atmosphärisch: 1
+  Cthulhu-Büste: 1
+  First-Person Adventures: 1
+  Irgendwann: 1
+  Lore: 1
+  Lovecraft: 1
+  Simples: 1
+  Teufel: 1
+  Xonar DGX: 1
+
+Game: steam_reviews/570_Dota2.json
+  Youtube: 1
+
+Game: steam_reviews/57300_AmnesiaTheDarkDescent.json
+  Amnesia: 1
+
+Game: steam_reviews/578080_PUBGBATTLEGROUNDS.json
+  Boo: 1
+  Hoo: 1
+  Hunt Showdown: 1
+
+Game: steam_reviews/582010_MonsterHunterWorld.json
+  Armour: 1
+
+Game: steam_reviews/588230_Beckett.json
+  Becketty: 1
+  Blue Velvet: 1
+  Bukowski: 1
+  Bunuel: 1
+  David Lynch: 1
+  Gris: 1
+  Humble Bundle: 1
+  Jan Švankmajer: 1
+  Kafkowski: 1
+  Lorenzo Mattotti: 1
+  Lynch: 1
+  Matthew Barney’s Cremaster: 1
+  Naked Lunch: 1
+  Samuel Beckett: 1
+  W. Burroughs: 1
+  gore: 1
+
+Game: steam_reviews/602430_YonoandtheCelestialElephants.json
+  A: 1
+  follower actually suggested it to me and it was more than: 1
+  just made with: 1
+  just perfect: 1
+
+Game: steam_reviews/629840_Caligo.json
+  Edgar Allen Poe: 1
+
+Game: steam_reviews/632470_DiscoElysium-TheFinalCut.json
+  Disco: 1
+  Disco Elysium: 1
+  Douglas Adams: 1
+  Fallout: 1
+  Gamer: 1
+  Gripping: 1
+  Hunter S. Thompson: 1
+  Kim Kitsuragi: 1
+  Kings Quest: 1
+  Robert Asprin: 1
+  Skyrim: 1
+  Steve Meretzky: 1
+  William S. Burroughs: 1
+  devs: 1
+  mechanics?[/b]: 1
+
+Game: steam_reviews/696480_TheNorwoodSuite.json
+  david lynch: 1
+  frank zappa: 1
+
+Game: steam_reviews/70400_RecettearAnItemShopsTale.json
+  kawaii corpse: 1
+
+Game: steam_reviews/705610_WhereTheyCremateTheRoadkill.json
+  Cinema: 1
+  Escher: 1
+  Gingiva: 1
+  John Clowder: 1
+  Leger: 1
+  Literally: 1
+  Man Ray: 1
+  Yellow Submarine: 1
+  keyboard controls: 1
+  mindf*ckery: 1
+
+Game: steam_reviews/70_Half-Life.json
+  Freeman it'l: 1
+  Gordan Freeman: 1
+  Gordon: 1
+  Gordon Freeman: 1
+  Look Gordon: 1
+  meth: 1
+
+Game: steam_reviews/714120_LittleMisfortune.json
+  Haruki Murakami: 1
+  Tolstoy: 1
+
+Game: steam_reviews/736260_BabaIsYou.json
+  Bravo Arvi Teikari: 1
+  George Berkeley: 1
+  Lava: 1
+
+Game: steam_reviews/743390_DISTRAINT2.json
+  Distraint 2: 1
+  Jesse Makkonen: 1
+
+Game: steam_reviews/761620_Beholder2.json
+  Beholder 2: 1
+  Beholder 3: 1
+  Bland: 1
+  devs: 1
+  npcs: 1
+
+Game: steam_reviews/842100_Daymare1998.json
+  Dead Space: 1
+  Escape: 1
+  Jesus: 1
+  Juan Deag: 1
+  Little Suzy: 1
+  Magnum: 1
+  Raven: 1
+  Sam: 1
+  Silent Hill: 1
+  devs: 1
+
+Game: steam_reviews/856310_SeulAloneTheentre.json
+  David Lynch: 1
+  Strap: 1
+
+Game: steam_reviews/857980_VoidBastards.json
+  Stanley Parable: 1
+
+Game: steam_reviews/864550_RadiantOne.json
+  Dreamy: 1
+  Specs: 1
+
+Game: steam_reviews/865610_Backbone.json
+  Howard Lotor: 1
+
+Game: steam_reviews/868520_killer7.json
+  Gegner: 1
+  Teufel: 1
+  Xonar DGX: 1
+  coole Anime-Filmchen: 1
+  unfair: 1
+
+Game: steam_reviews/870780_ControlUltimateEdition.json
+  Alan Wake: 2
+  David Lynch: 1
+  Jesse: 1
+  Jesse Faden: 1
+  max: 1
+
+Game: steam_reviews/893180_CatherineClassic.json
+  CEllEbro: 1
+  Ergo Sum Oenomeus: 1
+  Homosexual: 1
+  Human Human: 1
+  kein pudding: 1
+
+Game: steam_reviews/893850_THELONGING.json
+  Disco Elysium: 1
+  Einstein: 1
+  Hegel: 1
+  Marx: 1
+  Schopenhauer: 1
+
+Game: steam_reviews/913740_WORLDOFHORROR.json
+  H. P. Lovecraft: 1
+  Junji Ito: 1
+
+Game: steam_reviews/938560_INMOST.json
+  Wundervoll: 1
+
+Game: steam_reviews/945360_AmongUs.json
+  pls pls pls: 1
+
+Game: steam_reviews/946050_SodaDungeon2.json
+  Cookies[/b: 1
+  Shop[/b: 1
+  Unity: 1
+  thind-gke-euw.prd.data.corp.unity3d.com: 1
+
+Game: steam_reviews/964440_HellisOthers.json
+  Alice: 1
+  Max Payne: 1
+  Pros: 1
+
+Game: steam_reviews/999020_MegaManZeroZXLegacyCollection.json
+  Mega Man Zero: 1
+
